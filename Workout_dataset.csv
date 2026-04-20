@@ -1,0 +1,51 @@
+Age,Gender,Height_cm,Weight_kg,Fitness_Goal,Activity_Level,Experience,Diet,Water_Intake,Sleep_Duration,Medical_Condition,Workout_Location,Workout_Type
+39,Male,162,68,Weight Loss,Sedentary,Beginner,Vegetarian,Less than 2L,5-7 hours,Back Pain,Home,Yoga
+30,Male,180,85,Weight Loss,Sedentary,Beginner,Non-Vegetarian,Less than 2L,5-7 hours,Back Pain,Home,Yoga
+24,Male,176,70,General Fitness,Moderately Active,Intermediate,Mixed,2-3L,7-9 hours,,Gym,Mixed Workout
+45,Male,160,70,Weight Loss,Sedentary,Beginner,Vegetarian,Less than 2L,5-7 hours,Knee Issues,Home,Yoga
+28,Male,179,77,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+28,Male,165,62,General Fitness,Moderately Active,Intermediate,Vegetarian,2-3L,7-9 hours,,Gym,Mixed Workout
+24,Female,175,69,General Fitness,Lightly Active,Beginner,Mixed,2-3L,7-9 hours,,Home,Cardio
+21,Male,158,50,Muscle Gain,Lightly Active,Beginner,Vegetarian,2-3L,7-9 hours,,Home,Yoga
+33,Male,178,83,General Fitness,Moderately Active,Intermediate,Mixed,2-3L,7-9 hours,,Gym,Mixed Workout
+31,Male,164,62,Endurance Building,Moderately Active,Intermediate,Vegan,More than 3L,7-9 hours,,Outdoor,HIIT
+34,Female,176,79,Endurance Building,Very Active,Intermediate,Non-Vegetarian,More than 3L,7-9 hours,,Outdoor,HIIT
+41,Female,171,80,Weight Loss,Sedentary,Beginner,Non-Vegetarian,Less than 2L,5-7 hours,Back Pain,Home,Yoga
+41,Male,169,78,Weight Loss,Sedentary,Beginner,Non-Vegetarian,Less than 2L,5-7 hours,Back Pain,Home,Yoga
+26,Male,161,56,Weight Loss,Lightly Active,Beginner,Vegan,2-3L,5-7 hours,,Home,Cardio
+36,Female,167,64,Endurance Building,Moderately Active,Intermediate,Vegan,More than 3L,7-9 hours,,Outdoor,HIIT
+34,Male,177,80,General Fitness,Moderately Active,Intermediate,Mixed,2-3L,7-9 hours,,Gym,Mixed Workout
+22,Male,174,68,General Fitness,Lightly Active,Beginner,Mixed,2-3L,7-9 hours,,Home,Cardio
+37,Female,180,85,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+23,Male,178,72,Endurance Building,Very Active,Intermediate,Non-Vegetarian,More than 3L,7-9 hours,,Outdoor,HIIT
+33,Female,178,82,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+37,Male,173,76,General Fitness,Moderately Active,Intermediate,Mixed,2-3L,7-9 hours,,Gym,Mixed Workout
+35,Female,177,78,Endurance Building,Very Active,Intermediate,Non-Vegetarian,More than 3L,7-9 hours,,Outdoor,HIIT
+27,Female,168,65,General Fitness,Moderately Active,Intermediate,Vegan,2-3L,7-9 hours,,Home,Mixed Workout
+33,Male,164,61,General Fitness,Moderately Active,Intermediate,Vegetarian,2-3L,7-9 hours,,Gym,Mixed Workout
+30,Male,182,90,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+28,Male,161,57,Muscle Gain,Lightly Active,Beginner,Vegetarian,2-3L,7-9 hours,,Gym,Strength Training
+25,Male,160,55,Weight Loss,Lightly Active,Beginner,Vegetarian,2-3L,5-7 hours,,Home,Cardio
+28,Male,165,60,General Fitness,Moderately Active,Intermediate,Mixed,2-3L,7-9 hours,,Gym,Mixed Workout
+35,Female,168,66,Endurance Building,Moderately Active,Intermediate,Vegan,More than 3L,7-9 hours,,Outdoor,HIIT
+26,Male,182,88,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+25,Male,159,54,Weight Loss,Lightly Active,Beginner,Vegan,2-3L,5-7 hours,,Home,Cardio
+32,Male,181,84,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+26,Male,157,52,Weight Loss,Lightly Active,Beginner,Vegetarian,2-3L,7-9 hours,,Home,Yoga
+40,Male,160,69,Weight Loss,Sedentary,Beginner,Vegetarian,Less than 2L,5-7 hours,Knee Issues,Home,Yoga
+29,Male,162,58,Weight Loss,Lightly Active,Beginner,Vegetarian,2-3L,5-7 hours,,Home,Cardio
+22,Female,175,68,Muscle Gain,Moderately Active,Beginner,Non-Vegetarian,2-3L,7-9 hours,,Gym,Strength Training
+31,Male,180,86,Muscle Gain,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Gym,Strength Training
+29,Male,166,63,General Fitness,Moderately Active,Intermediate,Vegan,2-3L,7-9 hours,,Gym,Mixed Workout
+23,Male,174,66,General Fitness,Lightly Active,Beginner,Mixed,2-3L,7-9 hours,,Home,Cardio
+36,Male,167,65,Endurance Building,Moderately Active,Intermediate,Vegan,More than 3L,7-9 hours,,Outdoor,HIIT
+29,Male,163,58,Muscle Gain,Lightly Active,Beginner,Vegetarian,2-3L,7-9 hours,,Gym,Strength Training
+38,Male,159,72,Weight Loss,Sedentary,Beginner,Vegetarian,Less than 2L,5-7 hours,Knee Issues,Home,Yoga
+40,Male,172,90,Weight Loss,Sedentary,Beginner,Mixed,Less than 2L,5-7 hours,Knee Issues,Gym,Cardio
+22,Male,174,68,General Fitness,Lightly Active,Beginner,Mixed,2-3L,7-9 hours,,Home,Cardio
+35,Male,170,75,Endurance Building,Very Active,Advanced,Non-Vegetarian,More than 3L,7-9 hours,,Outdoor,HIIT
+27,Male,163,59,Weight Loss,Lightly Active,Beginner,Vegan,2-3L,5-7 hours,,Home,Cardio
+42,Male,170,82,Weight Loss,Sedentary,Beginner,Mixed,Less than 2L,5-7 hours,Knee Issues,Home,Cardio
+38,Male,160,67,Weight Loss,Sedentary,Beginner,Vegetarian,Less than 2L,5-7 hours,Knee Issues,Home,Yoga
+24,Male,175,69,General Fitness,Lightly Active,Beginner,Mixed,2-3L,7-9 hours,,Home,Cardio
+27,Male,165,60,General Fitness,Moderately Active,Intermediate,Vegetarian,2-3L,7-9 hours,,Gym,Mixed Workout
